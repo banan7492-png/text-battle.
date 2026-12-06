@@ -1,0 +1,41 @@
+{
+  "heroes": [
+    {
+      "name": "Воїн", "health": 120, "damage": 25, "armor": 5, "resist": 0.1, "speed": 100,
+      "items": [{"name": "Сталевий меч", "damage": 5, "armor": 0, "bonus": 0.0}],
+      "abilities": [
+        {"name": "Бойовий клич", "kind": "physical", "power": 0,
+         "effect": {"name": "Ярість", "bonus": 0.3, "debuff": 0.0, "turns": 2}, "on_self": true}
+      ]
+    },
+    {
+      "name": "Маг", "health": 80, "damage": 10, "armor": 0, "resist": 0.3, "speed": 150,
+      "abilities": [
+        {"name": "Вогняна куля", "kind": "magic", "power": 35, "res_pen": 0.1},
+        {"name": "Зцілення", "kind": "heal", "power": 25}
+      ]
+    },
+    {
+      "name": "Лучник", "health": 90, "damage": 18, "armor": 2, "resist": 0.05, "speed": 200,
+      "items": [{"name": "Шкіряний обладунок", "damage": 0, "armor": 3, "bonus": 0.05}]
+    }
+  ],
+  "enemies": [
+    {"name": "Гоблін", "health": 70, "damage": 15, "armor": 1, "resist": 0.0, "speed": 120},
+    {
+      "name": "Орк", "health": 140, "damage": 28, "armor": 6, "resist": 0.15, "speed": 90,
+      "abilities": [
+        {"name": "Важкий удар", "kind": "physical", "power": 12,
+         "effect": {"name": "Оглушення", "bonus": 0.0, "debuff": 0.25, "turns": 1}}
+      ]
+    },
+    {
+      "name": "Темний чаклун", "health": 85, "damage": 8, "armor": 0, "resist": 0.4, "speed": 110,
+      "abilities": [
+        {"name": "Тіньова стріла", "kind": "magic", "power": 30, "res_pen": 0.15},
+        {"name": "Прокляття", "kind": "magic", "power": 10,
+         "effect": {"name": "Слабкість", "bonus": 0.0, "debuff": 0.3, "turns": 2}}
+      ]
+    }
+  ]
+}
